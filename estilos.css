@@ -1,0 +1,1049 @@
+@charset "UTF-8";
+@import url("https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap");
+
+:root {
+  --laranja: #ff5100;
+  --laranja-escuro: #ff5e00;
+  --preto: #0b0b0b;
+  --cinzento-claro: #ebebeb;
+  --branco: #ffffff;
+  --cinzento-medio: #888888;
+  --maxw-content: 1400px;
+  --ff: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  --batata: red;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  overflow-x: hidden;
+}
+
+body {
+  font-family: var(--ff);
+  font-size: 15px;
+  line-height: 1.35;
+  color: var(--preto);
+  background: var(--branco);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+promocoes
+/* ========================================= 
+    HEADER & NAV 
+   ========================================= */
+.banner-topo {
+  height: 45px;
+  padding-top: 5px;
+  font-family: "Roboto Condensed", sans-serif;
+  background: var(--laranja);
+  color: var(--preto);
+  font-weight: 700;
+  font-size: 12px;
+  text-align: center;
+}
+
+.cabecalho-principal {
+  position: relative;
+  z-index: 70;
+  width: 100%;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+}
+
+.cabecalho-interno {
+  width: 100%;
+  height: 100%;
+  max-width: var(--maxw-content);
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.nav-esquerda {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.logo-texto-sixt {
+  font-weight: 900;
+  font-size: 30px;
+  letter-spacing: -1px;
+  color: var(--branco);
+  padding: 4px 8px;
+}
+
+.nav-principal {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  color: var(--cinzento-medio);
+  gap: 16px;
+}
+
+.nav-principal img {
+  width: 25px;
+  height: 25px;
+}
+
+.nav-principal a {
+  color: white;
+}
+
+.link-nav {
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  color: white;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.icone-nav {
+  width: 18px;
+  height: 18px;
+  fill: var(--branco);
+}
+
+.grupo-login {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: white;
+}
+
+.separador-login {
+  color: var(--cinzento-claro);
+}
+
+.link-registo {
+  color: var(--branco);
+}
+
+.btn-icone {
+  background: transparent;
+  border: 0;
+  padding: 6px;
+  border-radius: 8px;
+}
+
+.fundo-mobile {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: none;
+  z-index: 90;
+}
+
+.fundo-mobile.show {
+  display: block;
+}
+
+.menu-mobile {
+  position: fixed;
+  top: 0;
+  left: -280px;
+  width: 280px;
+  height: 100%;
+  background: #111;
+  padding: 20px;
+  z-index: 100;
+  transition: left 0.3s ease;
+}
+
+.menu-mobile.open {
+  left: 0;
+}
+
+.menu-mobile a {
+  color: #fff;
+  display: block;
+  padding: 12px 0;
+  font-weight: 600;
+  border-bottom: 1px solid #333;
+}
+
+.fechar-menu {
+  background: none;
+  color: #fff;
+  font-size: 22px;
+  border: none;
+  margin-bottom: 20px;
+}
+
+.seccao-imagem-hero {
+  width: 100%;
+  height: 692px;
+  background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.85) 0%, rgba(0, 0, 0, 0.3) 30%, rgba(0, 0, 0, 0) 60%), url("img/navegacao/hero img.webp");
+  background-size: cover;
+  background-position: center center;
+  margin-top: -72px;
+  position: relative;
+}
+
+main {
+  position: relative;
+  z-index: 10;
+  margin-top: -60px;
+}
+
+.container-widget-reserva {
+  position: fixed;
+  top: 105px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 22px;
+  width: calc(100% - 40px);
+  max-width: var(--maxw-content);
+  padding: 20px;
+  z-index: 60;
+  background-color: var(--branco);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.widget-reserva {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+  background: var(--branco);
+}
+
+.tabs-widget {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 0;
+  flex-wrap: wrap;
+}
+
+.item-tab {
+  padding: 10px 18px;
+  border-radius: 50px;
+  background: var(--cinzento-claro);
+  font-weight: 600;
+  font-size: 14px;
+  border: none;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.item-tab.ativo {
+  background: #000;
+  color: #fff;
+}
+
+.item-tab:hover {
+  background: #f0f0f0;
+}
+
+.formulario-reserva {
+  display: grid;
+  grid-template-columns: 2fr auto 1fr 1fr auto;
+  gap: 15px;
+  align-items: end;
+  position: relative;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.rotulo-campo {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--preto);
+}
+
+/* INPUTS */
+.input-com-icone {
+  position: relative;
+  width: 100%;
+}
+
+.input-com-icone input {
+  width: 100%;
+  padding: 14px 14px 14px 45px;
+  border: 1px solid #dcdcdc;
+  border-radius: 8px;
+  font-size: 15px;
+  background: #fff;
+}
+
+.input-com-icone .icone {
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 20px;
+  height: 20px;
+  pointer-events: none;
+}
+
+.input-com-icone .icone.clicavel {
+  pointer-events: auto;
+  cursor: pointer;
+}
+
+.linha-data {
+  display: flex;
+  gap: 8px;
+}
+
+.linha-data input {
+  background: #f7f7f7;
+  border: none;
+  border-radius: 12px;
+  padding: 14px 14px 14px 42px;
+  font-size: 15px;
+  width: 100%;
+  outline: none;
+}
+
+/* Devolução diferente */
+.link-devolucao-diferente {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  padding: 14px 0;
+}
+
+.alternar-devolucao-diferente {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.campo-devolucao-diferente {
+  display: none;
+}
+
+.btn-submeter {
+  background: var(--laranja);
+  color: #fff;
+  padding: 14px 40px;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 15px;
+  border: none;
+  white-space: nowrap;
+  transition: background 0.3s;
+}
+
+.btn-submeter:hover {
+  background: var(--laranja-escuro);
+}
+
+.rodape-widget {
+  display: block;
+}
+
+.link-negocios {
+  text-decoration: underline;
+  font-size: 13px;
+  color: #333;
+  cursor: pointer;
+}
+
+/* ========================================= 
+    DROPDOWNS 
+   ========================================= */
+.dropdown-localizacao {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  width: 720px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+  display: flex;
+  overflow: hidden;
+  z-index: 200;
+}
+
+.dropdown-localizacao.escondido {
+  display: none;
+}
+
+.locais-esquerda {
+  width: 45%;
+  border-right: 1px solid #eee;
+  padding: 16px;
+}
+
+.locais-direita {
+  width: 55%;
+  padding: 20px;
+}
+
+.item-localizacao {
+  width: 100%;
+  padding: 12px 14px;
+  background: transparent;
+  border: none;
+  text-align: left;
+  font-weight: 600;
+  border-radius: 8px;
+}
+
+.item-localizacao:hover {
+  background: #f2f2f2;
+}
+
+/* ========================================= 
+    CONTEÚDO PRINCIPAL 
+   ========================================= */
+.banner-promocional {
+  background: var(--laranja);
+  color: var(--preto);
+  text-align: center;
+  margin-top: 50px;
+  padding: 20px;
+}
+
+.banner-promocional h1 {
+  font-size: 60px;
+  font-weight: 1000;
+  letter-spacing: .02em;
+  margin-bottom: 6px;
+}
+
+.banner-promocional p {
+  font-weight: 600;
+  font-size: 15px;
+  color: #111;
+}
+
+.beneficios-sixt {
+  width: 100%;
+  max-width: 1200px;
+  margin: 50px auto;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.item-beneficio {
+  display: flex;
+  gap: 15px;
+}
+
+.icone-beneficio {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+}
+
+/* Resultados */
+.resultados-carros {
+  max-width: 1500px;
+  background: var(--cinzento-claro);
+  border-radius: 18px;
+  margin: 50px auto;
+  padding: 35px;
+}
+
+.grelha-carros {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+}
+
+.cartao-carro {
+  background: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  transition: transform .3s;
+  cursor: pointer;
+}
+
+.cartao-carro:hover {
+  transform: translateY(-8px);
+}
+
+.cartao-carro img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.cartao-carro h3 {
+  font-size: 19px;
+  font-weight: 700;
+  margin: 15px 15px 5px;
+}
+
+.cartao-carro p {
+  font-size: 14px;
+  color: #555;
+  margin: 5px 15px;
+}
+
+.cartao-carro .btn-reservar {
+  width: calc(100% - 30px);
+  margin: 15px;
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  background: var(--cinzento-claro);
+  color: var(--laranja);
+  font-weight: 600;
+}
+
+.cartao-carro .btn-reservar:hover {
+  background: var(--laranja);
+  color: white;
+}
+
+/* Promos */
+.promocoes {
+  max-width: var(--maxw-content);
+  margin: 80px auto;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: 1fr 1fr ;
+  grid-template-rows: 300px 300px;
+  gap: 28px;
+}
+
+.cartao-promocional {
+  position: relative;
+  background-size: cover;
+  border-radius: 20px;
+  padding: 30px;
+  color: #fff;
+  display: grid;
+  flex-direction: column;
+  justify-content:flex-end;
+}
+
+.cartao-promocional.largo {
+  grid-column: 1/5;
+  background-image: url('img/mercedes.webp');
+}
+
+.cartao-promocional.hu {
+  background-image: url('img/smart.webp');
+}
+
+.cartao-promocional.ok {
+  background-image: url('img/porche.webp');
+}
+
+.cartao-promocional button {
+  width: fit-content;
+  padding: 10px 24px;
+  border-radius: 29px;
+  border: none;
+  font-weight: 700;
+}
+
+.tag-promocional {
+  position: absolute;
+  top: 16px;
+  left: 20px;
+  background: rgba(0, 0, 0, 0.75);
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+/* Mais Sixt */
+.mais-sixt {
+  background-color: var(--cinzento-claro);
+  width: 100%;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.container-mais {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 35px;
+  max-width: var(--maxw-content);
+  margin: 0 auto;
+}
+
+.cartao-mais {
+  border-radius: 20px;
+  overflow: hidden;
+  position: relative;
+}
+
+.cartao-mais img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.texto-sobreposicao {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 50%;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0));
+  color: #fff;
+  padding-top: 30px;
+}
+
+.texto-sobreposicao button {
+  background: transparent;
+  border: 1px solid #fff;
+  color: #fff;
+  padding: 8px 25px;
+  border-radius: 50px;
+}
+
+/* Testemunho */
+.testemunho {
+  width: 100%;
+  height: 590px;
+  background-image: url('img/colega2.png');
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.conteudo-testemunho {
+  text-align: center;
+  color: var(--branco);
+  max-width: 900px;
+}
+
+.texto-testemunho {
+  font-size: 2rem;
+  font-weight: 500;
+}
+
+/* Secção Alugar */
+.seccao-alugar {
+  display: flex;
+  max-width: 1100px;
+  margin: 80px auto;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 60px 40px;
+  gap: 80px;
+  background: var(--branco);
+}
+
+.alugar-esquerda {
+  max-width: 360px;
+}
+
+.alugar-esquerda h1 {
+  font-size: 38px;
+  font-weight: 900;
+  margin-bottom: 25px;
+}
+
+.links-alugar {
+  display: grid !important;
+  grid-template-columns: repeat(4, 1fr) !important;
+  gap: 15px 35px;
+  width: 100%;
+}
+
+.links-alugar a {
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+  white-space: nowrap;
+}
+
+/* ========================================= 
+    BOTÕES DAS ABAS 
+   ========================================= */
+.tabs-alugar {
+  display: flex !important;
+  flex-wrap: nowrap !important;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.btn-tab-alugar {
+  background-color: #f2f2f2;
+  color: #000;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 50px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin-right: 8px;
+  margin-bottom: 10px;
+  white-space: nowrap !important;
+}
+
+.btn-tab-alugar:hover {
+  background-color: #e5e5e5;
+}
+
+.btn-tab-alugar.ativo {
+  background-color: #000;
+  color: #fff;
+}
+
+/* ========================================= 
+    RODAPÉ 
+   ========================================= */
+.rodape {
+  background: #141414;
+  color: var(--branco);
+  padding: 40px 4% 30px;
+}
+
+.rodape-topo {
+  display: grid;
+  grid-template-columns: auto auto 1fr;
+  gap: 40px;
+  align-items: start;
+}
+
+.rodape-esquerda {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.redes-sociais-rodape {
+  justify-self: end;
+  display: flex;
+  gap: 20px;
+}
+
+.redes-sociais-rodape img {
+  width: 26px;
+  height: 26px;
+  object-fit: contain;
+  filter: invert(1);
+}
+
+.rodape-fundo {
+  margin-top: 25px;
+  border-top: 1px solid #333;
+  padding-top: 20px;
+  display: flex;
+  gap: 20px;
+}
+
+.logo-rodape {
+  width: 100px;
+  height: auto;
+  margin-bottom: 10px;
+}
+
+/* Estilo para o botão "Ver detalhes do preço" nos resultados */
+.ver-detalhes {
+  background: var(--cinzento-claro);
+  color: var(--preto);
+  border: none;
+  border-radius: 6px;
+  padding: 6px 12px;
+  font-size: 11px;
+  font-weight: 700;
+  margin-top: 8px;
+  margin-left: 5px;
+  cursor: pointer;
+  transition: all 0.3s;
+  display: inline-block;
+}
+
+.ver-detalhes:hover {
+  background: var(--laranja);
+  color: #fff;
+}
+
+.escondido {
+  display: none;
+}
+
+/* ========================================= 
+    MEDIA QUERIES  
+   ========================================= */
+@media screen and (max-width: 1200px) {
+  .cabecalho-interno {
+    padding: 0 15px;
+  }
+
+  .link-nav span {
+    display: none;
+  }
+
+  .container-widget-reserva {
+    margin-top: 40px;
+    top: 60px;
+    width: calc(100% - 30px);
+  }
+
+  .formulario-reserva {
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+
+  .container-mais {
+    grid-template-columns: repeat(2, 1fr);
+    max-width: 550px;
+  }
+
+  .seccao-alugar {
+    flex-direction: column;
+    padding: 40px 30px;
+  }
+
+  .links-alugar {
+    grid-template-columns: repeat(3, 1fr) !important;
+  }
+
+  .rodape-topo {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .redes-sociais-rodape {
+    justify-self: start;
+    grid-column: 1 / -1;
+  }
+}
+
+@media screen and (max-width: 768px) {
+
+ 
+
+.tabs-alugar
+{
+
+ flex-direction:column;
+
+}.links-alugar
+{
+
+    -ms-flex-align: end;
+    gap: 20px;
+}
+
+
+  
+  .nav-principal {
+    display: none;
+  }
+
+  .banner-topo {
+    height: 25px;
+  }
+
+  .cabecalho-principal {
+    height: 60px;
+  }
+
+  .logo-texto-sixt {
+    font-size: 24px;
+  }
+
+  .link-nav {
+    font-size: 0;
+    padding: 8px;
+  }
+
+  .link-nav .icone-nav {
+    width: 22px;
+    height: 22px;
+  }
+
+  .grupo-login {
+    font-size: 0;
+  }
+
+  .separador-login,
+  .link-devolucao-diferente {
+    display: none;
+  }
+
+  .seccao-imagem-hero {
+    height: 500px;
+    margin-top: -60px;
+  }
+
+  .container-widget-reserva {
+    top: 45px;
+  }
+
+  .formulario-reserva {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .input-com-icone input {
+    font-size: 16px;
+  }
+
+  .btn-submeter {
+    width: 100%;
+    padding: 16px;
+    font-size: 0;
+    display: flex;
+    justify-content: center;
+  }
+
+  .btn-submeter::after {
+    content: "Mostrar veículos";
+    font-size: 16px;
+    font-weight: 700;
+    color: #fff;
+  }
+
+  .dropdown-localizacao {
+    width: 90%;
+    left: 5%;
+    transform: none;
+    flex-direction: column;
+    top: calc(100% + 8px);
+  }
+
+  .locais-esquerda {
+    width: 100%;
+    border-right: none;
+    border-bottom: 1px solid #eee;
+  }
+
+  .locais-direita {
+    width: 100%;
+  }
+
+  .links-alugar {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+
+  .banner-promocional h1 {
+    font-size: 32px;
+  }
+
+  .promocoes {
+    margin: 40px auto;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+  }
+
+  .cartao-promocional.largo {
+    grid-column: 1;
+  }
+
+  .container-mais {
+    grid-template-columns: 1fr;
+    max-width: 100%;
+  }
+
+  .testemunho {
+    height: 450px;
+  }
+
+  .alugar-esquerda h1 {
+    font-size: 28px;
+  }
+
+  .rodape-topo {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .rodape-widget {
+    width: 100%;
+    text-align: center;
+  }
+
+  .tabs-widget {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .item-tab {
+    flex: 1;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .linha-data {
+    display: flex;
+    gap: 10px;
+  }
+
+  .linha-data input {
+    flex: 1;
+    width: auto;
+    min-width: 0;
+  }
+
+  .rotulo-campo {
+    margin-bottom: 6px;
+    display: block;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .seccao-imagem-hero {
+    height: 400px;
+  }
+
+  .container-widget-reserva {
+    padding: 12px;
+  }
+
+  .item-tab {
+    flex: 1;
+    justify-content: center;
+    font-size: 12px;
+  }
+
+  .links-alugar {
+    grid-template-columns: 1fr !important;
+  }
+
+  .banner-promocional h1 {
+    font-size: 26px;
+  }
+
+  .testemunho {
+    height: 380px;
+  }
+
+  .rodape {
+    padding: 25px 15px;
+  }
+
+  .apps-rodape img {
+    width: 130px;
+  }
+}

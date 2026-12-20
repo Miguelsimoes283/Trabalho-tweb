@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <title>SIXT - Aluguer de Carros</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="img/logoico.ico">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <!--barra laranja do topo-->
+    <div class="banner-topo">113 anos de SIXT. 113 anos de tradição.</div>
+    <div id="fundo-mobile" class="fundo-mobile"></div>
+    <nav id="menu-mobile" class="menu-mobile">
+        <button id="fechar-menu" class="fechar-menu">✕</button>
+        <a href="#">Gerir reservas</a>
+        <a href="#">PT | €</a>
+        <a href="#">Iniciar sessão</a>
+        <a href="#">Registar</a>
+    </nav>
+    <div class="container-hero">
+        <header class="cabecalho-principal">
+            <div class="cabecalho-interno">
+                <div class="nav-esquerda">
+                    <button class="btn-icone" id="alternar-menu" aria-label="Abrir menu">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="22" height="22">
+                            <path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z" fill="#fff"/>
+                        </svg>
+                    </button>
+                    <a class="marca" href="#">
+                        <img src="img/logo 1.png" alt="SIXT">
+                    </a>
+                </div>
+                <nav class="nav-principal">
+                    <img src="img/navegacao/car (1).png">
+                    <a href="#" class="nav-link" alt="">Gerir as Reservas</a>
+                    <img src="img/navegacao/globo (1).png">
+                    <a href="#" class="nav-link" alt="">PT | €</a>
+                    <div class="grupo-login">
+                        <img src="img/navegacao/pessoas.png" alt="">
+                        <a href="#" class="link-nav">Iniciar sessão</a>
+                        <span class="separador-login">|</span>
+                        <a href="#" class="link-registo">Registar</a>
+                    </div>
+                </nav>
+            </div>
+        </header>
+        <div class="seccao-imagem-hero"></div>
+        <div class="container-widget-reserva">
+            <div class="widget-reserva">
+                <div class="tabs-widget">
+                    <button  id="selecionar1" class="item-tab ativo" data-tab="carros"><img src="img/navegacao/carrob.png" width="20" height="20"> Carros</button>
+                    <button id="selecionar2" class="item-tab" data-tab="carrinhas"><img src="img/navegacao/vanp.png" width="25" height="25"> Carrinhas</button>
+                </div>
+                <form class="formulario-reserva" id="formulario-reserva">
+                    <label class="campo campo-localizacao">
+                        <span class="rotulo-campo">Levantamento e devolução</span>
+                        <div class="input-com-icone">
+                            <input type="text" id="localizacao" placeholder="Aeroporto, cidade ou endereço" autocomplete="off" value="Porto Aeroporto">
+                            <img src="img/navegacao/procurar.png" class="icone" id="btn-pesquisa-local" alt="Pesquisar">
+                        </div>
+                        <div id="dropdown-localizacao" class="dropdown-localizacao escondido">
+                            <div class="locais-esquerda">
+                                <p class="titulo-locais">Estações populares</p>
+                                <button class="item-localizacao ativo" data-title="Lisboa Centro/Estefânia" data-address="Rua José Estêvão 3, Lisboa" data-hours="Seg - Dom: 08:00 - 19:00">
+                                    🏢 Lisboa Centro/Estefânia
+                                </button>
+                                <button class="item-localizacao" data-title="Porto Aeroporto" data-address="Aeroporto Francisco Sá Carneiro" data-hours="Seg - Dom: 07:00 - 23:00">
+                                    ✈️ Porto Aeroporto
+                                </button>
+                                <button class="item-localizacao" data-title="Lisboa Aeroporto">
+                                    ✈️ Lisboa Aeroporto
+                                </button>
+                                <button class="item-localizacao" data-title="Faro Aeroporto" data-address="Aeroporto de Faro" data-hours="Seg - Dom: 07:00 - 23:00">
+                                    ✈️ Faro Aeroporto
+                                </button>
+                                <button class="item-localizacao" data-title="Madeira Aeroporto" data-address="Santa Catarina" data-hours="Seg - Dom: 07:00 - 23:00">
+                                    ✈️ Madeira Aeroporto
+                                </button>
+                                <button class="item-localizacao" data-title="Porto Boavista" data-address="Av. da Boavista 1203" data-hours="Seg - Dom: 08:00 - 19:00">
+                                    🏢 Porto Boavista
+                                </button>
+                            </div>
+                            <div class="locais-direita">
+                                <h4 id="titulo-local">Lisboa Centro/Estefânia</h4>
+                                <p id="morada-local">Rua José Estêvão 3, Lisboa</p>
+                                <p id="horario-local">Seg - Dom: 08:00 - 19:00</p>
+                            </div>
+                        </div>
+                    </label>
+                    <label class="alternar-devolucao-diferente">
+                        <input type="checkbox" id="alternar-devolucao" autocomplete="off">
+                        <span>Local de devolução diferente</span>
+                    </label>
+                    <label class="campo campo-localizacao campo-devolucao-diferente">
+                        <span class="rotulo-campo">Local de devolução</span>
+                        <div class="input-com-icone" id="gatilho-local-devolucao">
+                            <input type="text" id="local-devolucao" placeholder="Aeroporto, cidade ou endereço" autocomplete="off">
+                            <img src="img/navegacao/procurar.png" class="icone" alt="">
+                        </div>
+                        <div class="dropdown-localizacao escondido2" id="dropdown-local-devolucao">
+                            <div class="locais-esquerda">
+                                <p class="titulo-locais">Estações populares</p>
+                                <button class="item-localizacao" data-title="Lisboa Aeroporto">✈️ Lisboa Aeroporto</button>
+                                <button class="item-localizacao" data-title="Porto Aeroporto">✈️ Porto Aeroporto</button>
+                                <button class="item-localizacao" data-title="Lisboa Centro/Estefânia">🏢 Lisboa Centro/Estefânia</button>
+                            </div>
+                        </div>
+                    </label>
+                    <label class="campo campo-data">
+                        <span class="rotulo-campo">Data de recolha</span>
+                        <div class="linha-data">
+                            <input type="date" id="data-recolha" value="2026-01-10">
+                            <input type="time" id="hora-recolha" value="10:00">
+                        </div>
+                    </label>
+                    <label class="campo campo-data">
+                        <span class="rotulo-campo">Data de devolução</span>
+                        <div class="linha-data">
+                            <input type="date" id="data-devolucao" value="2026-01-14">
+                            <input type="time" id="hora-devolucao" value="10:00">
+                        </div>
+                    </label>
+                    <div class="campo botao-campo">
+                        <button class="btn-submeter" type="submit">Mostrar veículos</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+    <main>
+        <section class="banner-promocional">
+            <div class="banner-interno">
+                <h1>A AVENTURA COMEÇA AQUI. <br> EXPLORE O PODER DA MOBILIDADE PREMIUM.</h1>
+                <p>Aluguer mundial de viaturas premium ao melhor preço.</p>
+            </div>
+        </section>
+        <section id="resultados" class="resultados-carros escondido">
+            <h2>Veículos disponíveis</h2>
+            <div id="container-carros" class="grelha-carros"></div>
+        </section>
+        <section class="beneficios-sixt">
+            <div class="item-beneficio">
+                <img src="img/navegacao/planeta.png" alt="" class="icone-beneficio">
+                <div class="textos-beneficio">
+                    <h4>Confiável Mundialmente</h4>
+                    <p>+2000 estações SIXT em 105 países</p>
+                </div>
+            </div>
+            <div class="item-beneficio">
+                <img src="img/navegacao/car.png" alt="" class="icone-beneficio">
+                <div class="textos-beneficio">
+                    <h4>Veículos Exclusivos</h4>
+                    <p>Desde modelos económicos até viaturas premium</p>
+                </div>
+            </div>
+            <div class="item-beneficio">
+                <img src="img/navegacao/cuidados.png" alt="" class="icone-beneficio">
+                <div class="textos-beneficio">
+                    <h4>Serviço de Excelência</h4>
+                    <p>Sem stress, Sem complicações</p>
+                </div>
+            </div>
+        </section>
+        <section class="promocoes">
+            <div class="cartao-promocional largo">
+                <span class="tag-promocional">-24% DE DESCONTO</span>
+                <h3>MERRY SIXTMAS</h3>
+                <button type="button">Saiba mais</button>
+            </div>
+            <div class="cartao-promocional hu">
+                <h3>CONDUZIR EM LISBOA É FÁCIL</h3>
+                <button type="button">Saiba mais</button>
+            </div>
+            <div class="cartao-promocional ok">
+                <h3>DESCUBRA A NOSSA GAMA PORSCHE</h3>
+                <button type="button">Saiba mais</button>
+           </div>
+             <div class="cartao-promocional hu">
+                <h3>CONDUZIR EM LISBOA É FÁCIL</h3>
+                <button type="button">Saiba mais</button>
+          </div>
+            <div class="cartao-promocional ok">
+                <h3>DESCUBRA A NOSSA GAMA PORSCHE</h3>
+                <button type="button">Saiba mais</button>
+            </div>
+        </section>
+        <section class="mais-sixt">
+            <h2>MAIS SIXT</h2>
+            <div class="container-mais">
+                <div class="cartao-mais sobreposicao">
+                    <div class="texto-sobreposicao">
+                        <h3>SIXT EMPRESAS</h3>
+                        <p>Verifique os benefícios para clientes corporativos.</p>
+                        <button>Saber mais</button>
+                    </div>
+                    <img src="img/colegas.png" alt="SIXT Empresas">
+                </div>
+                <div class="cartao-mais sobreposicao">
+                    <div class="texto-sobreposicao">
+                        <h3>SUBSCRIÇÃO AUTOMÓVEL SIXT+</h3>
+                        <p>A forma mais flexível de ter um carro, sem comprar ou fazer um leasing.</p>
+                        <button>Saber mais</button>
+                    </div>
+                    <img src="img/bmw.jpeg" alt="SIXT Plus">
+                </div>
+                <div class="cartao-mais sobreposicao">
+                    <div class="texto-sobreposicao">
+                        <h3>SIXT RIDE</h3>
+                        <p>Descubra o serviço de boleia ideal para a sua viagem.</p>
+                        <button>Saber mais</button>
+                    </div>
+                    <img src="img/colega.png" alt="SIXT Ride">
+                </div>
+            </div>
+        </section>
+        <section class="testemunho">
+            <div class="sobreposicao-testemunho"></div>
+            <div class="conteudo-testemunho">
+                <p class="texto-testemunho">Excelente atendimento, recomendo vivamente das melhores experiências que já tive no que toca a alugueres de automóveis.</p>
+                <p class="autor-testemunho">— Yasmin, Porto</p>
+            </div>
+        </section>
+        <section class="seccao-alugar">
+            <div class="alugar-esquerda">
+                <h1>SIXT ALUGUER DE<br>CARROS<br>PORTUGAL</h1>
+                <p>Bem-vindo à SIXT rent a car! Desde 1912, a SIXT tem vindo a desenvolver soluções de mobilidade adaptando-as às cada vez mais exigentes necessidades dos seus clientes. Líder de mercado no seu país de origem (Alemanha) e uma das 4 mais importantes companhias de aluguer de carros na Europa.</p>
+            </div>
+            <div class="alugar-direita">
+                <div class="tabs-alugar">
+                    <button class="btn-tab-alugar ativo" data-cat="aeroportos-pt">Aeroportos de Portugal</button>
+                    <button class="btn-tab-alugar" data-cat="balcoes-pt">Balcões em Portugal</button>
+                    <button class="btn-tab-alugar" data-cat="balcoes-aero">Balcões em Aeroportos</button>
+                    <button class="btn-tab-alugar" data-cat="mundo">Ao redor do mundo</button>
+                 </div>
+                <div class="links-alugar" id="lista-links-alugar"></div>
+                
+                <div>
+                    <a class="link-pais-sixt" id="link-fundo-cat" href="#">SIXT em Portugal</a>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="rodape">
+        <div class="rodape-topo">
+            <div class="rodape-esquerda">
+                <img src="img/logo2.png" class="logo-rodape" alt="Logo">
+                <div class="coluna-rodape produtos">
+                    <h4>Os nossos produtos</h4>
+                    <a href="#">Aluguer de viaturas</a>
+                    <a href="#">Aluguer de carrinhas comerciais</a>
+                    <a href="#">As nossas localizações</a>
+                    <a href="#">SIXT Ride</a>
+                    <a href="#">Cartões Sixt</a>
+                    <a href="#">Registar o meu negócio</a>
+                </div>
+            </div>
+            <div class="coluna-rodape ajuda">
+                <h4>Ajuda e mais</h4>
+                <a href="#">Informações de aluguer</a>
+                <a href="#">Termos e Condições</a>
+                <a href="#">Grupo SIXT</a>
+                <a href="#">Responsabilidade corporativa</a>
+                <a href="#">Código de Ética e Conduta</a>
+                <a href="#">Plano de Prevenção de Riscos de Corrupção</a>
+                <a href="#">Canal de Denúncia</a>
+                <a href="#">Via Verde</a>
+            </div>
+            <div class="redes-sociais-rodape">
+                <img src="img/footer/social.png" alt="Facebook">
+                <img src="img/footer/youtube.png" alt="YouTube">
+                <img src="img/footer/logos.png" alt="X">
+                <img src="img/footer/instagram.png" alt="Instagram">
+                <img src="img/footer/linkedin.png" alt="LinkedIn">
+            </div>
+        </div>
+        <div class="apps-rodape">
+            <img src="img/footer/app_store_black_en.svg" alt="App Store">
+            <img src="img/footer/google_play_en.svg" alt="Google Play">
+        </div>
+        <div class="livro-rodape">
+            <img src="img/footer/livroreclamacoes.png" alt="Livro de Reclamações">
+        </div>
+        <div class="rodape-fundo">
+            <a href="#">Contactos</a>
+            <a href="#">Informações de aluguer</a>
+            <a href="#">Ficha Técnica</a>
+            <a href="#">Política de Privacidade</a>
+            <a href="#">Alugueres Empresariais</a>
+            <a href="#">Termos e Condições</a>
+            <a href="#">Política da Qualidade</a>
+            <a href="#">Configurações das cookies</a>
+            <span class="copy">© Sixt 2025</span>
+        </div>
+    </footer>
+    <script src="logica.js" defer></script>
+</body>
+</html>
